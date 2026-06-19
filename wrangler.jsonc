@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "igm-12",
+  "name": "igmm",
   "compatibility_date": "2026-05-24",
   "main": "./dist/worker.js",
   "observability": { "enabled": true },

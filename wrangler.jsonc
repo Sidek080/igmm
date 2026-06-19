@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "igm-12",
+  "compatibility_date": "2026-05-24",
+  "main": "./dist/worker.js",
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": "./dist/public",
+    "not_found_handling": "single-page-application"
+  },
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": {
+    "DISCORD_WEBHOOK_URL": ""
+  }
+}
